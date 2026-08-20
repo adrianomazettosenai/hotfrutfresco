@@ -1,0 +1,6 @@
+{
+  "appId": "com.fresco.hortis",
+  "appName": "Horti Fresco",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
